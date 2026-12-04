@@ -1,0 +1,20 @@
+{
+  "name": "bson",
+  "package": "bson",
+  "version": "1.0.0",
+  "title": "مكتبة bson — مكتبة bson للغة APL للغة APL",
+  "description": "مكتبة bson للغة APL. كلمات عربية للغة APL تلف حزمة bson.",
+  "entry": "bson_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bson"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bson"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bson"
+}
