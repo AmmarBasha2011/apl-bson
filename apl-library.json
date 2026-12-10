@@ -3,7 +3,7 @@
  "package": "bson",
  "version": "1.0.0",
  "title": "مكتبة bson للغة APL",
- "description": "مكتبة bson للغة APL. كلمات عربية للغة APL تلف حزمة bson.",
+ "description": "ترميز BSON وفكّه بأسماء عربية: التحويل من وإلى بيانات MongoDB.",
  "entry": "bson_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
